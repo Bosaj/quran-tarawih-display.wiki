@@ -1,26 +1,10 @@
-# Welcome to the Qur'an Tarawih Live Mosque Display & Recitation Sync Wiki
+# شاشة التراويح · Tarawih Display
 
-Welcome to the official documentation for **Qur'an Tarawih Live Mosque Display & Recitation Sync** (`@Bosaj/quran-tarawih-display`).
+Shows the verse the imam is reciting, live on the mosque screen during Tarawih. Warsh and Hafs. No server and no account, and it works offline after one download.
 
-## Project Overview
+**Live:** https://tarawih-display.vercel.app · **Code and setup:** [README](https://github.com/Bosaj/quran-tarawih-display#readme)
 
-Live Qur'an verse display for mosque projection screens during Tarawih prayers, synchronizing rendered ayah typography to the imam's recitation.
-
----
-
-## Documentation Navigation
-
-* **[Architecture & System Design](1-Architecture)** — High-level architecture, module decomposition, and data flow.
-* **[Roadmap & Milestones](2-Roadmap)** — Version progression, future features, and release schedules.
-* **[Developer Setup & Contribution](Developer-Setup)** — Local environment setup, test execution, and CI/CD workflows.
-
----
-
-## Key Principles & Quality Standards
-
-1. **Deterministic Quality:** 100% automated test coverage for core business logic and critical paths.
-2. **Security & Privacy First:** Zero unencrypted credentials, explicit consent gates, and secure communication channels.
-3. **Open Collaboration:** Adherence to Conventional Commits and semantic versioning.
-
----
-*Maintained with excellence by [@Bosaj](https://github.com/Bosaj).*
+## Pages
+- [[1-Architecture]]: how sound becomes a verse on screen
+- [[2-Roadmap]]: what is done, and what is untested
+- [[Developer-Setup]]: running it locally
